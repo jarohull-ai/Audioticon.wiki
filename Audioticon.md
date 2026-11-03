@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/jarohull-ai/Audioticon/main/assets/logo.png" alt="Audioticon Logo" width="280" style="border-radius: 20px;" />
+</p>
+
 # 🎙️ Audioticon — The Emoji-Directed Audiobook Engine & Studio
 
 > **Transform plain text and ebooks into broadcast-grade, multi-voiced audiobooks with intuitive emoji directing syntax and zero DAW complexity.**
