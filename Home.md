@@ -98,7 +98,7 @@ Audioticon uses an expressive syntax inspired by theatrical scripts. Every marke
 |:---:|---|---|---|
 | `🎙️` | **Narrator (Default)** | `pl_PL-darkman-medium` / `en_US-lessac-medium` | `pl-PL-MarekNeural` / `en-US-GuyNeural` |
 | `👩` | **Female Character** | `pl_PL-gosia-medium` | `pl-PL-ZofiaNeural` / `en-US-JennyNeural` |
-| `👨` | **Male Character** | `pl_PL-darkman-medium` | `pl-PL-MarekNeural` / `en-US-ChristopherNeural` |
+| `👨` | **Male Character** | `pl_PL-mc_speech-medium` / `pl_PL-darkman-medium` | `pl-PL-MarekNeural` / `en-US-ChristopherNeural` |
 
 ---
 
