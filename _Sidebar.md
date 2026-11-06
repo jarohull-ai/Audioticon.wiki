@@ -9,22 +9,17 @@
 
 ---
 
-### 📖 Directing
-- **[Emoji Grammar](Audioticon#-the-emoji-directing-grammar)**
-- **[Multi-Voice Casting](Audioticon#5-multi-voice-casting)**
-- **[Audio FX & DSP](Audioticon#4-acoustic-environments--fx)**
+### 📖 Directing & Audio
+- **[Emoji Grammar & SFX](Home#-the-emoji-directing-grammar)**
+- **[4 Neural TTS Engines](Home#-4-neural-tts-engines-offline--byok-cloud)**
+- **[VoiceLab & Punch-In](Home#-voicelab-human-punch-in--voice-design)**
+- **[ACX & EBU R128 Ledger](Home#-audio-mastering--audio-ledger-certification)**
 
 ---
 
-### 🎛️ Audio & Studio
-- **[Mastering Standards](Audioticon#-audio-mastering--technical-specs)**
-- **[3D Web Studio](Audioticon#-audioticon-studio-web-interface)**
-- **[Configuration File](Audioticon#-configuration-audioticontoml)**
-
----
-
-### 💻 Development
-- **[CLI Reference](Audioticon#-command-line-interface-cli)**
-- **[Architecture](Audioticon#-project-architecture)**
+### 💻 Reference
+- **[CLI Commands](Home#-command-line-interface-cli)**
+- **[Config (`audioticon.toml`)](Home#-configuration-audioticontoml)**
+- **[Architecture](Home#-project-architecture)**
 - **[GitHub Repository](https://github.com/jarohull-ai/Audioticon)**
 - **[Live Demo](https://jarohull-ai.github.io/Audioticon/)**
