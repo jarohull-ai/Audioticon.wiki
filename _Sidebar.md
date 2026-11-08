@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/jarohull-ai/Audioticon/main/assets/logo.png" alt="Audioticon Logo" width="130" style="border-radius: 12px;" />
+  <img src="https://raw.githubusercontent.com/jarohull-ai/Audioticon/main/assets/logo.gif" alt="Audioticon Logo" width="130" style="border-radius: 12px;" />
 </p>
 
 ### 🎙️ Audioticon Wiki
